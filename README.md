@@ -7,7 +7,6 @@
 
 ---
 
-## About Me
 
 I'm a Computer Science student at CESAR School with an interest in Backend Development and Cybersecurity. I enjoy building software, solving problems, and developing solutions that make people's lives easier.
 
