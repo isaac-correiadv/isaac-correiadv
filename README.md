@@ -21,6 +21,7 @@ I'm a Computer Science student at CESAR School with an interest in Backend Devel
 | Backend | Python |
 | Version Control | Git, GitHub |
 | Operating Systems | Linux |
+| Learning Platforms | TryHackMe |
 
 ---
 
